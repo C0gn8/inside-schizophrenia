@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The doctor’s eyes | Vignettes | Inside Schizophrenia</title>
+<meta name="description" content="The first assessment with the on-call psychiatrist, the same night.">
+<meta property="og:title" content="The doctor’s eyes | Vignettes | Inside Schizophrenia"><meta property="og:description" content="The first assessment with the on-call psychiatrist, the same night.">
+<link rel="alternate" type="application/rss+xml" title="Inside Schizophrenia" href="../feed.xml">
+<link rel="preload" href="../fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Fraunces';src:url(../fonts/fraunces-latin-full-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Source Serif';src:url(../fonts/source-serif-4-latin-standard-normal.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:'Source Serif';src:url(../fonts/source-serif-4-latin-standard-italic.woff2) format('woff2');font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url(../fonts/inter-latin-standard-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--paper:#fbf9f4;--card:#fff;--ink:#16130f;--soft:#5e584f;--faint:#8b8478;--rule:#e6e0d4;--accent:#c8411b;--chip:#f1ece2;--tc:var(--accent);color-scheme:light}
+.t-what-psychosis-is-like{--tc:#7a3fc4}.t-living-with-it{--tc:#0f7a6a}.t-medication{--tc:#b4501a}.t-hospital{--tc:#1f5fb8}.t-working-in-psychiatry{--tc:#8a6d00}.t-research-and-language{--tc:#a3285a}.t-stigma-and-society{--tc:#b3261e}.t-benefits-and-services{--tc:#3d6b1f}.t-family-and-communication{--tc:#6b4a2a}.t-lived-experience{--tc:#2c5866}
+@media (prefers-color-scheme:dark){:root{--paper:#111110;--card:#1a1917;--ink:#efebe3;--soft:#b5ada1;--faint:#857e73;--rule:#2d2a26;--accent:#ff8a5c;--chip:#23211e;color-scheme:dark}.t-what-psychosis-is-like{--tc:#b892ff}.t-living-with-it{--tc:#5fd3bd}.t-medication{--tc:#ff9d63}.t-hospital{--tc:#7fb0ff}.t-working-in-psychiatry{--tc:#e6c34a}.t-research-and-language{--tc:#ff86b5}.t-stigma-and-society{--tc:#ff8a80}.t-benefits-and-services{--tc:#9fd673}.t-family-and-communication{--tc:#d9a878}.t-lived-experience{--tc:#86c6d8}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.display,h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto;font-variation-settings:'SOFT' 50,'WONK' 0}
+/* top strip + masthead */
+.strip{border-bottom:1px solid var(--rule);font-size:12.5px;color:var(--soft);letter-spacing:.02em}
+.strip .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:9px;padding-bottom:9px}
+.mast{text-align:center;padding:34px 0 18px;border-bottom:3px double var(--ink)}
+.mast a{text-decoration:none}
+.mast .display{display:block;font-size:clamp(46px,10.5vw,128px);line-height:.92;letter-spacing:-.035em;font-weight:850;
+  font-variation-settings:'SOFT' 100,'WONK' 1,'opsz' 144;animation:settle 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{font-weight:250;letter-spacing:.02em;opacity:0}to{font-weight:850;letter-spacing:-.035em;opacity:1}}
+.mast p{margin:12px auto 0;max-width:60ch;color:var(--soft);font:italic 400 clamp(16px,1.9vw,19px)/1.45 'Source Serif',Georgia,serif}
+/* sticky nav */
+nav.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+nav.bar .wrap{display:flex;align-items:center;gap:22px;height:52px;overflow-x:auto;scrollbar-width:none}
+nav.bar .wrap::-webkit-scrollbar{display:none}
+nav.bar .mini{font:800 19px 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;text-decoration:none;white-space:nowrap;letter-spacing:-.02em}
+nav.bar .links{display:flex;gap:20px;margin-left:auto;font-size:14.5px;font-weight:500}
+nav.bar .links a{text-decoration:none;color:var(--soft);white-space:nowrap}nav.bar .links a:hover,nav.bar .links a[aria-current]{color:var(--ink)}
+/* topic chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;background:var(--chip);font-size:13.5px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid transparent;cursor:pointer;font-family:inherit}
+.chip::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--tc)}
+.chip.all::before{display:none}
+.chip:hover{border-color:var(--tc)}.chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+/* kicker + headlines */
+.kicker{display:inline-block;font:700 11.5px/1 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--tc);text-decoration:none;margin-bottom:9px}
+.hl{text-decoration:none;display:block;transition:font-variation-settings .35s,color .2s}
+.hl:hover{color:var(--tc)}
+.hl h2,.hl h3{margin:0;font-weight:650;letter-spacing:-.015em;transition:font-weight .35s ease}
+.hl:hover h2,.hl:hover h3{font-weight:800}
+.stand{font-family:'Source Serif',Georgia,serif;color:var(--soft);margin:8px 0 0;line-height:1.45}
+.meta{font-size:12.5px;color:var(--faint);margin-top:10px;letter-spacing:.01em}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);margin:46px 0 0;padding-top:10px}
+.sec h2{margin:0;font-size:clamp(22px,2.8vw,30px);font-weight:800;letter-spacing:-.02em;font-variation-settings:'SOFT' 100,'WONK' 1}
+.sec a{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;white-space:nowrap}
+/* lead grid */
+.lead{display:grid;grid-template-columns:1.65fr 1fr;gap:0 34px;margin-top:18px}
+.lead .main{padding:8px 34px 24px 0;border-right:1px solid var(--rule)}
+.lead .main h2{font-size:clamp(34px,4.6vw,58px);line-height:1.02;font-variation-settings:'SOFT' 30,'WONK' 1}
+.lead .main .stand{font-size:clamp(18px,1.9vw,22px)}
+.lead .main .ex{font-family:'Source Serif',serif;font-size:17px;line-height:1.6;margin:16px 0 0;color:var(--ink)}
+.lead .main .ex::first-letter{font:800 3.2em/.8 'Fraunces',serif;float:left;margin:6px 8px 0 0;color:var(--tc)}
+.side article{padding:10px 0 18px;border-bottom:1px solid var(--rule)}.side article:last-child{border-bottom:0}
+.side h3{font-size:24px;line-height:1.12}
+.row3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--rule)}
+.row3 article{padding:18px 22px 6px 0}.row3 article+article{padding-left:22px;border-left:1px solid var(--rule)}
+.row3 h3{font-size:21px;line-height:1.15}
+@media (max-width:860px){.lead{grid-template-columns:1fr}.lead .main{border-right:0;padding-right:0;border-bottom:1px solid var(--rule)}
+ .row3{grid-template-columns:1fr}.row3 article,.row3 article+article{padding:16px 0 8px;border-left:0;border-top:1px solid var(--rule)}.row3 article:first-child{border-top:0}}
+/* feed list */
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:grid;grid-template-columns:86px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.feed .date{font-family:'Fraunces',serif;text-align:left;line-height:1;color:var(--faint)}
+.feed .date b{display:block;font-size:38px;font-weight:300;color:var(--ink);letter-spacing:-.03em;font-variation-settings:'opsz' 144}
+.feed .date span{font:600 11.5px 'Inter',sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.feed h3{font-size:clamp(22px,2.4vw,28px);line-height:1.12}
+.feed .stand{font-size:17px}
+@media (max-width:600px){.feed li{grid-template-columns:1fr;gap:6px}.feed .date{display:flex;gap:8px;align-items:baseline}.feed .date b{font-size:15px;font-weight:600;color:var(--faint);font-family:'Inter',sans-serif;letter-spacing:0}.feed .date b::after{content:''}}
+/* topic tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:18px;margin-top:20px}
+.tile{background:var(--card);border-top:4px solid var(--tc);border-radius:2px 2px 10px 10px;padding:18px 20px 16px;box-shadow:0 1px 0 var(--rule)}
+.tile h3{margin:0;font-size:24px;font-weight:750;letter-spacing:-.015em}.tile h3 a{text-decoration:none}.tile h3 a:hover{color:var(--tc)}
+.tile .count{font-size:12.5px;color:var(--faint);margin:4px 0 8px}
+.tile p.d{font-family:'Source Serif',serif;color:var(--soft);margin:0 0 12px;line-height:1.45}
+.tile ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.tile li{padding:8px 0;border-bottom:1px solid var(--rule);font-family:'Fraunces',serif;font-size:16.5px;line-height:1.25}
+.tile li:last-child{border-bottom:0}.tile li a{text-decoration:none}.tile li a:hover{color:var(--tc)}
+/* page heads */
+.phead{padding:36px 0 18px;border-bottom:1px solid var(--rule)}
+.phead h1{margin:0;font-size:clamp(40px,7vw,84px);line-height:.98;letter-spacing:-.025em;word-spacing:.06em;font-weight:800;font-variation-settings:'SOFT' 100,'WONK' 1,'opsz' 144;color:var(--tc)}
+.phead.neutral h1{color:var(--ink)}
+.phead p{font:italic 400 clamp(17px,2vw,21px)/1.45 'Source Serif',serif;color:var(--soft);margin:10px 0 0;max-width:60ch}
+.search{width:100%;font:400 clamp(18px,2.2vw,22px) 'Fraunces',serif;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink);margin-top:18px}
+.search:focus{outline:2px solid var(--accent);outline-offset:1px}
+.month{font:700 12px 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:34px 0 0;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.empty{font-family:'Source Serif',serif;color:var(--soft);padding:30px 0}
+/* article */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--tc);z-index:30}
+article.post{max-width:700px;margin:0 auto;padding:44px 0 0}
+article.post header h1{font-size:clamp(38px,6.4vw,70px);line-height:1.0;letter-spacing:-.03em;font-weight:780;margin:0;font-variation-settings:'SOFT' 50,'WONK' 1}
+article.post header .stand{font-style:italic;font-size:clamp(19px,2.3vw,24px);margin-top:16px}
+.byline{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--soft);padding:16px 0;margin:24px 0 30px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.byline b{color:var(--ink);font-weight:600}
+.body{font:400 clamp(18px,1.9vw,20px)/1.72 'Source Serif',Georgia,serif;font-optical-sizing:auto}
+.body p{margin:0 0 1.15em}
+.body .origin{font:400 14.5px/1.55 'Inter',sans-serif;color:var(--soft);background:var(--chip);border-left:3px solid var(--tc);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:1.8em}
+.body .first::first-letter{font:800 4.1em/.78 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;float:left;margin:.08em .1em 0 -.02em;color:var(--tc)}
+.body h2{font-size:clamp(25px,3vw,31px);line-height:1.15;letter-spacing:-.015em;font-weight:720;margin:1.8em 0 .55em}
+.body h3{font-size:22px;margin:1.5em 0 .4em;font-weight:700}
+.body strong{font-weight:650}
+.body blockquote{margin:1.4em 0;padding:0 0 0 22px;border-left:3px solid var(--tc);font-style:italic;color:var(--soft)}
+.body ul,.body ol{padding-left:1.3em}.body li{margin:.35em 0}
+.body hr{border:0;text-align:center;margin:2.2em 0}.body hr::after{content:'◆  ◆  ◆';color:var(--tc);font-size:12px;letter-spacing:.4em}
+.body hr+p em:only-child{display:block;font-size:.95em}
+.body a{color:var(--tc)}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:46px 0 0}
+.next a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px}
+.next a:hover{border-color:var(--tc)}
+.next small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.next span{font:650 19px/1.2 'Fraunces',serif}
+.next .r{text-align:right}
+@media (max-width:600px){.next{grid-template-columns:1fr}.next .r{text-align:left}}
+.about{max-width:700px;margin:0 auto}.about .body{margin-top:26px}
+.note{font:400 15px/1.55 'Inter',sans-serif;background:var(--chip);border-radius:10px;padding:14px 18px;color:var(--soft)}
+footer{margin-top:70px;border-top:3px double var(--ink);padding:26px 0 44px;color:var(--soft);font-size:13.5px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:12px 30px}
+footer .name{font:800 22px 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;color:var(--ink);letter-spacing:-.02em}
+footer a{color:var(--soft)}
+@media (max-width:700px){footer .wrap{grid-template-columns:1fr}}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(500px,100%),1fr));gap:18px;margin-top:20px}
+.book{display:grid;grid-template-columns:92px 1fr;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--rule);border:1px solid var(--rule)}
+.spine{background:var(--bc);color:#fff;display:flex;align-items:center;justify-content:center;padding:14px 0;position:relative}
+.spine::after{content:'';position:absolute;inset:0 auto 0 8px;width:2px;background:rgba(255,255,255,.25)}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);font:800 19px/1 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;letter-spacing:-.01em;white-space:nowrap}.spine.long span{font-size:15.5px}
+.book .info{padding:18px 20px}
+.book h3{margin:0;font-size:25px;line-height:1.1;font-weight:750;letter-spacing:-.015em}
+.bsub{margin:4px 0 0;font:italic 400 17px/1.35 'Source Serif',serif;color:var(--soft)}
+.blurb{margin:10px 0 0;font:400 16px/1.5 'Source Serif',serif}
+.stores{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.store{font-size:13.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--rule);background:var(--paper)}
+.store:hover{border-color:var(--bc)}.store.main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (max-width:480px){.book{grid-template-columns:58px 1fr}.spine span{font-size:15px}}
+body.home nav.bar .mini{opacity:0;transition:opacity .3s}body.home.scrolled nav.bar .mini{opacity:1}
+@media (max-width:640px){nav.bar .mini{display:none}nav.bar .links{margin-left:0;gap:18px}nav.bar .links a[href$='feed.xml']{display:none}.strip span:last-child{display:none}}
+.t-vig{--tc:#1d6b73}
+@media (prefers-color-scheme:dark){.t-vig{--tc:#6cc4c9}}
+.vfilters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.vfilters select{font:500 14.5px 'Inter',sans-serif;padding:9px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);max-width:100%}
+.vlist{list-style:none;margin:6px 0 0;padding:0}
+.vlist li{display:grid;grid-template-columns:62px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.vlist .num{font:300 34px/1 'Fraunces',serif;color:var(--faint);letter-spacing:-.03em;font-variation-settings:'opsz' 144}
+.vlist h3{font-size:clamp(22px,2.4vw,28px);line-height:1.12}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--soft);text-decoration:none}
+a.tag:hover{color:var(--ink)}
+.tag.aud{background:transparent;border:1px solid var(--rule)}
+.tag.cw{background:transparent;color:var(--accent);border:1px solid currentColor}
+@media (max-width:600px){.vlist li{grid-template-columns:1fr;gap:4px}.vlist .num{font-size:15px;font-family:'Inter',sans-serif;font-weight:600}}
+.intro{max-width:700px;font:400 18px/1.6 'Source Serif',Georgia,serif;margin-top:22px}.intro p{margin:0 0 1em}
+.how{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px;margin-top:8px}
+.how div{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--tc);border-radius:2px 2px 10px 10px;padding:14px 16px;font-size:14.5px;color:var(--soft)}
+.how b{display:block;font:700 17px 'Fraunces',serif;color:var(--ink);margin-bottom:4px}
+.ctx{font:400 15px/1.55 'Inter',sans-serif;color:var(--soft);background:var(--chip);border-left:3px solid var(--tc);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:1.8em}
+.ctx b{color:var(--ink)}
+.excerpt p.gap{text-align:center;color:var(--faint);text-indent:0}
+.teach{margin-top:40px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:22px 24px}
+.teach h2{margin:0 0 8px;font-size:24px;font-weight:750;letter-spacing:-.01em}
+.teach p{font:400 17px/1.6 'Source Serif',serif;margin:0 0 1em}
+.teach ol{font:400 17px/1.55 'Source Serif',serif;margin:0;padding-left:1.3em}.teach li{margin:.45em 0}
+.teach .row{border-top:1px solid var(--rule);padding-top:16px;margin-top:6px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body class="t-vig">
+<nav class="bar" aria-label="Site"><div class="wrap"><a class="mini" href="../index.html">Inside Schizophrenia</a><div class="links"><a href='../index.html'>Front page</a><a href='../topics.html'>Topics</a><a href='../archive.html'>All essays</a><a href='../vignettes.html'>Vignettes</a><a href='../books.html'>Book</a><a href='../about.html'>About</a><a href='../feed.xml'>RSS</a></div></div></nav>
+<main class="wrap"><div class='progress'></div><article class='post'><header><a class='kicker' href='../vignettes.html'>Vignette 14 of 94</a><h1>The doctor’s eyes</h1><div class='tags'><a class='tag' href='../vignettes.html?t=delusions'>Delusions</a><a class='tag' href='../vignettes.html?t=assessment'>Assessment</a><span class='tag aud'>Clinicians</span><span class='tag aud'>Students</span></div></header><div class='byline'><span>From the memoir of my first episode, by <b>Dr Oli Delgaram-Nejad</b></span><span>4 min read</span></div><div class='body excerpt'><div class='ctx'><b>Context.</b> The first assessment with the on-call psychiatrist, the same night.</div><p>A few minutes later, another member of staff appeared. A short, cheerful and talkative young woman with short brown hair and a kind, easing smile. She told me that I could meet with the on-call psychiatrist, [the on-call psychiatrist]. Led through a maze of corridors and double doors, I moved up some stairs in search of the meeting room. As I rounded the staircase, my eyes fell, fixed, to two used, artfully arranged teabags on the floor.</p><p>I thought back to a metaphor that [a friend] would repeatedly use to describe the effect that smoking too much pot had been having on his body; his tired, ‘teabag lungs’.</p><p>I laughed, looked over to my chaperone and pointed at the floor, ‘my teabag lungs.’</p><p>She looked down at the teabags and smiled, briefly and dismissively, understandably failing to fully conceive of the (il)logical progression that underpinned my statement.</p><p>Sat in the meeting room, I waited a few minutes for [the on-call psychiatrist]. The second he entered the space, I fell into a haze of silent thought, struck immediately by the familiarity of his eyes.</p><p>‘I recognise your eyes.’ I mumbled, entirely thrown. In all likeliness, I hallucinated vividly, but those were, without a shred of doubt, the eyes of Derren Brown.</p><p>‘We’ll only throw at you what we think you can handle.’ This isn’t a manhunt, it’s a T.V show. Well that explains… everything.</p><p>He raised a flat, open hand, implying that I should say no more as he grinned, coyly, as though privy to a secret. His facial structure seemed a good fit, the hairline similar, the eyes an exact match.</p><p>Has to be.</p><p>Now,’ he began, in a voice identical to that of Harry Hill.</p><p>A disguise? A prosthetic?</p><p>Having followed Derren Brown’s work for many years, I’d grown aware that he harbours an array of hidden talents. Chiefly, that he’s something of a gifted impressionist. He’s also a friend of many popular figures and a fan of playing elaborate, often emotionally trying stunts on his subjects, with baffling psychological accuracy. Things were rapidly falling into (and out of) place in my head.</p><p>The events of the last few days, especially the extremes of emotion to which I’d been subjected, held the distinct ring of an elaborate script of his spritely, arcane design. It would also serve to explain my (hallucinated) interpretations of the Tumblr feed.</p><p>You’ve been smoking a lot of cannabis lately, I believe.’ He continued, still grinning as he placed an unusually long pen between his teeth, holding it between his fingers as one would a joint.</p><p>Everyone’s safe. I’m safe. That pen’s a bit massive.</p><p>Memories of an application, made during the last year of my A-Levels to one of the illusionist’s programmes raced into focus. The application form had informed me outright that I’d been unsuccessful, but, as it’s often necessary for the subjects of his shows to remain unaware that they’ve been chosen, I regarded the rejection as an unspoken affirmation that I had in fact, been shortlisted.</p><p>I looked down at his paperwork, which rested on the coffee table. The folders, fanned out in the manner of a spread deck of cards, only affirmed the magician hypothesis. The only piece of text that I could discern at that distance, the word ‘perception’, screamed off the page in large, red ink block capitals.</p><p>Is this all some kind of perception test? If so, spotting that’s surely the first challenge.</p><p>‘I’m going to ask you to come next door, if that’s alright? I need to take some of your blood.’</p><p>Soaring back to the Tumblr feed, I pictured an image post, depicting a quotation taken from an elderly Palestinian man on the Gaza strip, the echoes of which rattled above my racing internal monologue:</p><p>‘Take my blood from my veins, take my reason away, tie me up with crazy people, but I will not give an inch of Palestine.’</p><p>‘O.K.’ I nodded, still reeling from the sudden shift in the delusory narrative.</p><hr><p>‘Where are you, you little bastard.’ He muttered, searching the expanse of box trays for his equipment. When he noticed me watching him, he smiled warmly.</p><p>I say that, when I’m rooting through my shelves. He telling me I’ve been under surveillance?</p><p>‘Those are interesting tattoos,’ he stated, his eyes half resting on the needle and half on the recently acquired design. ‘Does that one mean anything in particular?’</p><p>‘It’s the,’ I tuned out as I too, focused partly on the needle. ‘Persian dove of peace, it’s a sign of good omens.’</p><p>He raised an eyebrow, ‘it looks like a fish.’</p><p>I tilted my head. From his angle, it did indeed look like a fish. ‘Oh yeah, I suppose you had something to do with that, didn’t you?’ The acquisition of the tattoo had been a spontaneous decision. His comment would become instrumental in setting about my search for links and dualities of meaning in all, mostly mundane stimuli.</p><p>Felt like a free choice.</p><p>My thoughts plummeted back to around a week before the episode. A friend of a friend, sat with [a coursemate] and me in the pub, had insisted that the design depicted a fish. No matter how hard I insisted that it’s the symbol of the dove of omens, he wouldn’t quit. It rang of foreshadowing.</p><p>Another knowing smile, ‘come on, let’s get this blood taken.’</p><p>‘Take my blood from my veins…’</p><p>Thankfully, I no longer interpreted phrases of that nature as subtle, sinister threats against my life.</p><p>‘All done.’ Doppelganger Derren removed the elastic tie from my arm. ‘Now, you won’t see me again, but keep doing what you’re doing and you’ll be seeing things clearly in good time.’</p><p>‘You won’t see me again.’ There’s a distinct ring of Derren Brown’s intermittent, dipping presence, both into and out of, the lives of his subjects contained within that statement.</p></div><section class='teach'><h2>Teaching notes</h2><p>I become convinced the doctor is a famous TV illusionist in disguise. The new belief is a relief: ‘This isn’t a manhunt, it’s a TV show.’ Shows how a persecutory delusion can shift into a grandiose one in minutes, and how routine details (a long pen, a word on a folder, a remark about a tattoo) get absorbed into the story.</p><div class='row'><h2>Questions for discussion</h2><ol><li>Why might the shift from persecution to ‘it’s a TV show’ have felt safer?</li><li>How might the doctor’s knowing smiles and jokes have been read?</li><li>What does this suggest about the value of plain, predictable behaviour during an assessment?</li></ol></div></section><div class='next'><a href='organ-harvesting.html'><small>&larr; Previous vignette</small><span>‘Are you going to harvest my organs?’</span></a><a class='r' href='clues-everywhere.html'><small>Next vignette &rarr;</small><span>Clues everywhere</span></a></div></article></main>
+<footer><div class="wrap"><div><div class="name">Inside Schizophrenia</div>&copy; Dr Oli Delgaram-Nejad. Personal experience, not medical advice.<br>No cookies, no tracking, no data collected. <a href='../privacy.html'>Privacy</a></div>
+<div>Struggling? In the UK, call Samaritans free on <b>116 123</b>, or NHS 111.<br>In an emergency, call 999.</div></div></footer>
+<script>(function(){var b=document.querySelector('.progress'),a=document.querySelector('article.post');if(!b||!a)return;
+function u(){var r=a.getBoundingClientRect(),h=a.offsetHeight-innerHeight;b.style.width=(h>0?Math.min(100,Math.max(0,-r.top/h*100)):100)+'%'}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();</script></body></html>
