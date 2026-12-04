@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c0gn8.github.io/inside-schizophrenia/sitemap.xml
