@@ -158,8 +158,8 @@ a.tag:hover{color:var(--ink)}
 .tag.aud{background:transparent;border:1px solid var(--rule)}
 .tag.cw{background:transparent;color:var(--accent);border:1px solid currentColor}
 @media (max-width:600px){.vlist li{grid-template-columns:1fr;gap:4px}.vlist .num{font-size:15px;font-family:'Inter',sans-serif;font-weight:600}}
-.intro{max-width:700px;font:400 18px/1.6 'Source Serif',Georgia,serif;margin-top:22px}.intro p{margin:0 0 1em}
-.how{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px;margin-top:8px}
+.intro{font:400 18px/1.6 'Source Serif',Georgia,serif;margin-top:22px}@media (min-width:861px){.intro{columns:2;column-gap:44px}.intro p{break-inside:avoid}}.intro p{margin:0 0 1em}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}@media (max-width:760px){.how{grid-template-columns:1fr}}
 .how div{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--tc);border-radius:2px 2px 10px 10px;padding:14px 16px;font-size:14.5px;color:var(--soft)}
 .how b{display:block;font:700 17px 'Fraunces',serif;color:var(--ink);margin-bottom:4px}
 .ctx{font:400 15px/1.55 'Inter',sans-serif;color:var(--soft);background:var(--chip);border-left:3px solid var(--tc);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:1.8em}
