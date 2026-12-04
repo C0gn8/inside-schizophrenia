@@ -126,11 +126,24 @@ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:12px 30px}
 footer .name{font:800 22px 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;color:var(--ink);letter-spacing:-.02em}
 footer a{color:var(--soft)}
 @media (max-width:700px){footer .wrap{grid-template-columns:1fr}}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(500px,100%),1fr));gap:18px;margin-top:20px}
+.book{display:grid;grid-template-columns:92px 1fr;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--rule);border:1px solid var(--rule)}
+.spine{background:var(--bc);color:#fff;display:flex;align-items:center;justify-content:center;padding:14px 0;position:relative}
+.spine::after{content:'';position:absolute;inset:0 auto 0 8px;width:2px;background:rgba(255,255,255,.25)}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);font:800 19px/1 'Fraunces',serif;font-variation-settings:'SOFT' 100,'WONK' 1;letter-spacing:-.01em;white-space:nowrap}.spine.long span{font-size:15.5px}
+.book .info{padding:18px 20px}
+.book h3{margin:0;font-size:25px;line-height:1.1;font-weight:750;letter-spacing:-.015em}
+.bsub{margin:4px 0 0;font:italic 400 17px/1.35 'Source Serif',serif;color:var(--soft)}
+.blurb{margin:10px 0 0;font:400 16px/1.5 'Source Serif',serif}
+.stores{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.store{font-size:13.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--rule);background:var(--paper)}
+.store:hover{border-color:var(--bc)}.store.main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (max-width:480px){.book{grid-template-columns:58px 1fr}.spine span{font-size:15px}}
 body.home nav.bar .mini{opacity:0;transition:opacity .3s}body.home.scrolled nav.bar .mini{opacity:1}
 @media (max-width:640px){nav.bar .mini{display:none}nav.bar .links{margin-left:0;gap:18px}nav.bar .links a[href$='feed.xml']{display:none}.strip span:last-child{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body class="t-benefits-and-services">
-<nav class="bar" aria-label="Site"><div class="wrap"><a class="mini" href="../index.html">Inside Schizophrenia</a><div class="links"><a href='../index.html'>Front page</a><a href='../topics.html'>Topics</a><a href='../archive.html'>All essays</a><a href='../about.html'>About</a><a href='../feed.xml'>RSS</a></div></div></nav>
+<nav class="bar" aria-label="Site"><div class="wrap"><a class="mini" href="../index.html">Inside Schizophrenia</a><div class="links"><a href='../index.html'>Front page</a><a href='../topics.html'>Topics</a><a href='../archive.html'>All essays</a><a href='../books.html'>Books</a><a href='../about.html'>About</a><a href='../feed.xml'>RSS</a></div></div></nav>
 <main class="wrap"><div class='progress'></div><article class='post'><header><a class='kicker' href='../topics/benefits-and-services.html'>Benefits and services</a><h1>&quot;What Can You Do?&quot;</h1><p class='stand'>My experience of being assessed for disability benefits with schizophrenia, and why it felt harder than my PhD</p></header><div class='byline'><span>By <b>Dr Oli Delgaram-Nejad</b></span><span>7 Aug 2026</span><span>4 min read</span></div><div class='body'><p class="origin">This article began as a YouTube video I recorded on 7 August 2026. I've since deleted the channel, because Substack and blogs are a better home for these ideas.</p>
 <p class="first">I've written about how the benefits system isn't really built for serious mental illness. This is about what applying for <strong>Personal Independence Payment (PIP)</strong>, and going through its assessments, has actually been like. I wrote it straight after a phone call from the benefits department about my appeal.</p>
 <h2>The first application</h2>
