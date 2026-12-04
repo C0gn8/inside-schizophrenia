@@ -144,6 +144,8 @@ body.home nav.bar .mini{opacity:0;transition:opacity .3s}body.home.scrolled nav.
 .t-vig{--tc:#1d6b73}
 @media (prefers-color-scheme:dark){.t-vig{--tc:#6cc4c9}}
 .chips.wrapc{flex-wrap:wrap;overflow:visible;padding-top:6px}.chips.wrapc .chip::before{display:none}.chip small{font-size:11.5px;opacity:.6}
+.more{display:none;font:600 13.5px 'Inter',sans-serif;color:var(--tc);background:none;border:0;padding:8px 2px;cursor:pointer}
+@media (max-width:640px){.tabs:not(.open) .chip:nth-child(n+8):not([aria-pressed=true]){display:none}.more{display:inline-block}}
 .flabel{font:700 11.5px 'Inter',sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--faint);margin:18px 0 0}
 .vfilters select{font:500 14.5px 'Inter',sans-serif;padding:9px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);max-width:100%}
 .vlist{list-style:none;margin:6px 0 0;padding:0}
